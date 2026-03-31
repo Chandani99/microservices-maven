@@ -1,0 +1,16 @@
+server:
+  port: 9000
+spring:
+  application:
+    name: order-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/order_service
+    username: root
+    password: Chandani@99
+
+  jpa:
+      # SQL Quires
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+      #spring.jpa.hibernates.platform=org.hibernate.dialect.MySQL8Dialect
